@@ -1,0 +1,227 @@
+{
+	"info": {
+		"_postman_id": "8e2779b2-e2ae-44e8-b5de-7072e2977000",
+		"name": "4032:lookup_assignment",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "12396403"
+	},
+	"item": [
+		{
+			"name": "http://localhost:4032/api/create/category",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"category_name\":\"Electronics\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:4032/api/create/category"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:4032/api/category",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:4032/api/category"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:4032/api/create/product",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n        \"productName\": \"Jeans Regular Fit\",\r\n        \"price\": 1200,\r\n        \"categoryId\": \"6933bda0727ba9304a1c0d2e\",\r\n        \"tags\": [\"jeans\", \"clothing\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:4032/api/create/product"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:4032/api/product",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:4032/api/product"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:4032/api/create/order",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n        \"userId\": \"6933c27d5bdfdba57b204698\",\r\n        \"status\": \"cancelled\",\r\n        \"createdAt\": \"2025-12-06\",\r\n            \"productId\": \"6933c0f79c1110f1bb5021ec\",\r\n            \"qty\": 2,\r\n            \"price\": \"1200\"\r\n          }\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:4032/api/create/order"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:4032/api/order",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:4032/api/order"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:4032/api/user",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n            \"userName\": \"Rajarshi Mondal\",\r\n            \"email\": \"rajarshi@example.com\",\r\n            \"password\": \"123456\",\r\n            \"phone\": \"9876543210\",\r\n            \"isAdmin\": false\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:4032/api/user"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:4032/api/products-with-category",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n            \"userName\": \"Rajarshi Mondal\",\r\n            \"email\": \"rajarshi@example.com\",\r\n            \"password\": \"123456\",\r\n            \"phone\": \"9876543210\",\r\n            \"isAdmin\": false\r\n}"
+				},
+				"url": "http://localhost:4032/api/products-with-category"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:4032/api/create/user",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:4032/api/create/user"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:4032/api/products-search",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "http://localhost:4032/api/products-search?search=Laptop",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "4032",
+					"path": [
+						"api",
+						"products-search"
+					],
+					"query": [
+						{
+							"key": "search",
+							"value": "Laptop"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:4032/api/orders/6933c73a5bdfdba57b2046aa/detail",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": "http://localhost:4032/api/orders/6933c73a5bdfdba57b2046aa/detail"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:4032/api/sales-by-category",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": "http://localhost:4032/api/sales-by-category"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:4032/api/top-products",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": "http://localhost:4032/api/top-products"
+			},
+			"response": []
+		}
+	]
+}
